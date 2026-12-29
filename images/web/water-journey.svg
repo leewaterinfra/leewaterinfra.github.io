@@ -1,68 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
-  <title>What happens to water between the street and the tap</title>
-  <rect width="960" height="420" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <title>What happens to drinking water inside a high-rise building</title>
+  <rect width="1000" height="580" fill="#ffffff"/>
 
-  <!-- ground -->
-  <rect x="0" y="300" width="960" height="120" fill="#f3efe6"/>
-  <line x1="0" y1="300" x2="960" y2="300" stroke="#b9ae98" stroke-width="1.5"/>
-  <text x="20" y="410" font-size="12" fill="#8a7f6b">street</text>
+  <!-- title -->
+  <text x="20" y="36" font-size="19" font-weight="700" fill="#1a1a1a">Between the street and the tap, water changes.</text>
+  <text x="20" y="60" font-size="12.5" fill="#5f5e5a">In a high-rise, that journey covers hundreds of feet, several pressure zones, and many hours.</text>
 
-  <!-- water main -->
-  <rect x="0" y="352" width="330" height="18" rx="9" fill="#31688e"/>
-  <text x="20" y="344" font-size="13" font-weight="600" fill="#31688e">Water main</text>
+  <!-- building shell -->
+  <rect x="250" y="100" width="180" height="400" fill="#fafafa" stroke="#6b6f7a" stroke-width="1.2"/>
+  <rect x="250" y="500" width="180" height="48" fill="#ededed" stroke="#6b6f7a" stroke-width="1.2"/>
+  <line x1="246" y1="100" x2="434" y2="100" stroke="#6b6f7a" stroke-width="3"/>
+  <line x1="250" y1="500" x2="430" y2="500" stroke="#555" stroke-width="2"/>
 
-  <!-- service line -->
-  <path d="M320 361 H470 V300" fill="none" stroke="#35b779" stroke-width="9" stroke-linecap="round"/>
-  <text x="352" y="392" font-size="13" font-weight="600" fill="#218a58">Service line</text>
-
-  <!-- building -->
-  <rect x="440" y="40" width="300" height="260" fill="#fbfbfd" stroke="#6b6f7a" stroke-width="1.5"/>
-  <path d="M430 40 L590 8 L750 40" fill="none" stroke="#6b6f7a" stroke-width="1.5"/>
-  <line x1="440" y1="130" x2="740" y2="130" stroke="#d6d8de"/>
-  <line x1="440" y1="215" x2="740" y2="215" stroke="#d6d8de"/>
-
-  <!-- riser -->
-  <path d="M470 300 V70 H700" fill="none" stroke="#35b779" stroke-width="6" stroke-linecap="round"/>
-  <path d="M470 160 H700" fill="none" stroke="#35b779" stroke-width="5"/>
-  <path d="M470 245 H560" fill="none" stroke="#35b779" stroke-width="5"/>
-
-  <!-- water heater + hot loop -->
-  <rect x="560" y="228" width="44" height="62" rx="8" fill="#fde2c8" stroke="#c2410c" stroke-width="1.5"/>
-  <text x="582" y="264" font-size="11" text-anchor="middle" fill="#9a3412">heater</text>
-  <path d="M604 245 H720 V100 H700" fill="none" stroke="#e8743b" stroke-width="5" stroke-linecap="round"/>
-
-  <!-- taps -->
-  <g fill="#440154">
-    <circle cx="700" cy="70" r="6"/><circle cx="700" cy="160" r="6"/><circle cx="700" cy="100" r="5"/>
+  <!-- floor lines -->
+  <g stroke="#e6e6e6" stroke-width="1">
+    <line x1="250" y1="125" x2="430" y2="125"/><line x1="250" y1="150" x2="430" y2="150"/>
+    <line x1="250" y1="175" x2="430" y2="175"/><line x1="250" y1="200" x2="430" y2="200"/>
+    <line x1="250" y1="225" x2="430" y2="225"/><line x1="250" y1="250" x2="430" y2="250"/>
+    <line x1="250" y1="275" x2="430" y2="275"/><line x1="250" y1="325" x2="430" y2="325"/>
+    <line x1="250" y1="350" x2="430" y2="350"/><line x1="250" y1="375" x2="430" y2="375"/>
+    <line x1="250" y1="400" x2="430" y2="400"/><line x1="250" y1="425" x2="430" y2="425"/>
+    <line x1="250" y1="450" x2="430" y2="450"/><line x1="250" y1="475" x2="430" y2="475"/>
   </g>
-  <text x="712" y="66" font-size="12" fill="#440154">tap</text>
+  <line x1="250" y1="304" x2="430" y2="304" stroke="#9aa0ab" stroke-width="1" stroke-dasharray="5 4"/>
 
-  <!-- dead leg / stagnation -->
-  <path d="M470 110 H520" fill="none" stroke="#35b779" stroke-width="5" stroke-dasharray="2 5" stroke-linecap="round"/>
+  <!-- floor labels -->
+  <g font-size="10.5" fill="#4a4a4a" text-anchor="end">
+    <text x="240" y="118">Top floor</text>
+    <text x="240" y="308">Mid-height</text>
+    <text x="240" y="496">Ground</text>
+    <text x="240" y="546" font-style="italic" fill="#777">Basement</text>
+  </g>
+  <g font-size="10" fill="#777" font-style="italic" text-anchor="end">
+    <text x="240" y="238">Upper zone</text>
+    <text x="240" y="466">Lower zone</text>
+  </g>
+
+  <!-- leader lines (drawn under the pipework) -->
+  <g stroke="#b3b7bf" stroke-width="1">
+    <line x1="296" y1="86" x2="552" y2="146"/>
+    <line x1="272" y1="210" x2="552" y2="211"/>
+    <line x1="330" y1="320" x2="552" y2="276"/>
+    <line x1="400" y1="360" x2="552" y2="341"/>
+    <line x1="306" y1="440" x2="552" y2="406"/>
+  </g>
+
+  <!-- city main + booster pump -->
+  <line x1="30" y1="528" x2="272" y2="528" stroke="#1f4e79" stroke-width="3"/>
+  <rect x="24" y="520" width="14" height="16" fill="#1f4e79"/>
+  <text x="30" y="512" font-size="10.5" fill="#1f4e79">City main</text>
+
+  <!-- potable supply riser -->
+  <path d="M272 522 V100" fill="none" stroke="#1f4e79" stroke-width="3"/>
+  <polygon points="268,230 276,230 272,221" fill="#1f4e79"/>
+  <polygon points="268,420 276,420 272,411" fill="#1f4e79"/>
+
+  <!-- distribution risers -->
+  <path d="M290 100 H330 V272" fill="none" stroke="#6baed6" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M296 291 H330 V470" fill="none" stroke="#6baed6" stroke-width="2.6" stroke-linejoin="round"/>
+  <g stroke="#6baed6" stroke-width="1.8">
+    <line x1="330" y1="130" x2="306" y2="130"/><line x1="330" y1="160" x2="306" y2="160"/>
+    <line x1="330" y1="220" x2="306" y2="220"/><line x1="330" y1="250" x2="306" y2="250"/>
+    <line x1="330" y1="320" x2="306" y2="320"/><line x1="330" y1="350" x2="306" y2="350"/>
+    <line x1="330" y1="380" x2="306" y2="380"/><line x1="330" y1="410" x2="306" y2="410"/>
+    <line x1="330" y1="440" x2="306" y2="440"/>
+  </g>
+  <line x1="330" y1="190" x2="300" y2="190" stroke="#6baed6" stroke-width="1.8" stroke-dasharray="3 3"/>
+  <g fill="#333">
+    <circle cx="306" cy="130" r="3"/><circle cx="306" cy="160" r="3"/>
+    <circle cx="306" cy="220" r="3"/><circle cx="306" cy="250" r="3"/>
+    <circle cx="306" cy="320" r="3"/><circle cx="306" cy="350" r="3"/>
+    <circle cx="306" cy="380" r="3"/><circle cx="306" cy="410" r="3"/>
+    <circle cx="306" cy="440" r="3"/>
+  </g>
+  <circle cx="300" cy="190" r="3" fill="#999"/>
+
+  <!-- storage tanks -->
+  <rect x="252" y="72" width="44" height="28" rx="2" fill="#9ad7a0" stroke="#2e7d32" stroke-width="1.4"/>
+  <rect x="252" y="277" width="44" height="26" rx="2" fill="#9ad7a0" stroke="#2e7d32" stroke-width="1.4"/>
+
+  <!-- hot water recirculation loop -->
+  <path d="M372 508 V130 H400 V508" fill="none" stroke="#e8743b" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="368,300 376,300 372,291" fill="#c2410c"/>
+  <polygon points="396,330 404,330 400,339" fill="#c2410c"/>
+  <rect x="356" y="508" width="60" height="30" rx="3" fill="#fde2c8" stroke="#c2410c" stroke-width="1.3"/>
+  <text x="386" y="524" font-size="9.5" text-anchor="middle" dominant-baseline="central" fill="#9a3412">water heater</text>
+
+  <!-- booster pump -->
+  <circle cx="272" cy="528" r="10" fill="#d62728" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="272" y="529" font-size="9" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#ffffff">P</text>
 
   <!-- callouts -->
-  <g font-size="13">
-    <line x1="520" y1="110" x2="780" y2="120" stroke="#9aa0ab" stroke-width="1"/>
-    <circle cx="520" cy="110" r="4" fill="#440154"/>
-    <text x="785" y="112" font-weight="700" fill="#440154">Living</text>
-    <text x="785" y="128" fill="#555">biofilm, Legionella</text>
+  <g font-size="12.5">
+    <rect x="552" y="138" width="10" height="10" fill="#1f4e79"/>
+    <text x="570" y="147" font-size="13" font-weight="700" fill="#1a1a1a">Moving</text>
+    <text x="570" y="165" fill="#555">pumping, pressure zones, transients</text>
 
-    <line x1="470" y1="200" x2="780" y2="190" stroke="#9aa0ab" stroke-width="1"/>
-    <circle cx="470" cy="200" r="4" fill="#31688e"/>
-    <text x="785" y="185" font-weight="700" fill="#31688e">Reacting</text>
-    <text x="785" y="201" fill="#555">disinfectant, metals</text>
+    <rect x="552" y="203" width="10" height="10" fill="#2e7d32"/>
+    <text x="570" y="212" font-size="13" font-weight="700" fill="#1a1a1a">Waiting</text>
+    <text x="570" y="230" fill="#555">water age in tanks, risers, dead legs</text>
 
-    <line x1="604" y1="260" x2="780" y2="262" stroke="#9aa0ab" stroke-width="1"/>
-    <circle cx="604" cy="260" r="4" fill="#c2410c"/>
-    <text x="785" y="257" font-weight="700" fill="#c2410c">Heating</text>
-    <text x="785" y="273" fill="#555">energy vs. safety</text>
+    <rect x="552" y="268" width="10" height="10" fill="#6baed6"/>
+    <text x="570" y="277" font-size="13" font-weight="700" fill="#1a1a1a">Reacting</text>
+    <text x="570" y="295" fill="#555">disinfectant decay, metals, scale</text>
 
-    <line x1="470" y1="330" x2="780" y2="335" stroke="#9aa0ab" stroke-width="1"/>
-    <circle cx="470" cy="330" r="4" fill="#218a58"/>
-    <text x="785" y="330" font-weight="700" fill="#218a58">Moving</text>
-    <text x="785" y="346" fill="#555">pressure, stagnation</text>
+    <rect x="552" y="333" width="10" height="10" fill="#e8743b"/>
+    <text x="570" y="342" font-size="13" font-weight="700" fill="#1a1a1a">Heating</text>
+    <text x="570" y="360" fill="#555">energy saved vs. Legionella risk</text>
+
+    <rect x="552" y="398" width="10" height="10" fill="#5b5b5b"/>
+    <text x="570" y="407" font-size="13" font-weight="700" fill="#1a1a1a">Living</text>
+    <text x="570" y="425" fill="#555">biofilm on every wetted surface</text>
   </g>
 
-  <text x="20" y="40" font-size="20" font-weight="700" fill="#222">Between the street and the tap,</text>
-  <text x="20" y="66" font-size="20" font-weight="700" fill="#222">water changes.</text>
+  <!-- legend -->
+  <rect x="552" y="456" width="424" height="92" rx="4" fill="#fbfbfb" stroke="#dcdfe4" stroke-width="1"/>
+  <text x="566" y="476" font-size="10.5" font-weight="700" fill="#4a4a4a">Legend</text>
+  <g font-size="10.5" fill="#4a4a4a">
+    <line x1="566" y1="496" x2="594" y2="496" stroke="#1f4e79" stroke-width="3"/>
+    <text x="602" y="500">Potable supply riser</text>
+    <line x1="566" y1="518" x2="594" y2="518" stroke="#6baed6" stroke-width="2.6"/>
+    <text x="602" y="522">Distribution to fixtures</text>
+    <circle cx="580" cy="538" r="3" fill="#333"/>
+    <text x="602" y="542">Fixture / demand node</text>
+
+    <rect x="780" y="490" width="24" height="12" rx="2" fill="#9ad7a0" stroke="#2e7d32" stroke-width="1.2"/>
+    <text x="814" y="500">Storage tank</text>
+    <line x1="780" y1="518" x2="804" y2="518" stroke="#e8743b" stroke-width="2.4"/>
+    <text x="814" y="522">Hot water loop</text>
+    <circle cx="792" cy="538" r="7" fill="#d62728"/>
+    <text x="792" y="539" font-size="7.5" font-weight="700" text-anchor="middle" dominant-baseline="central" fill="#ffffff">P</text>
+    <text x="814" y="542">Booster pump</text>
+  </g>
 </svg>
