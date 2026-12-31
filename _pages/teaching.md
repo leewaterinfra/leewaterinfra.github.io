@@ -19,7 +19,7 @@ author_profile: true
 - CEEN 303 Introductory Fluid Mechanics
 - CEEN 304 Introductory Fluid Mechanics Laboratory
 - CEEN 307 Hydraulic Design
-- CIVL 430 / ENVG 530 Water Infrastructure Systems Analytics (new course)
+- CEEN 430 / ENVG 530 AI and Data Analytics for Infrastructure Systems (new course)
 - CIVL 415 Independent Research; CIVG 757 Advanced Study in Civil Engineering; ENVG 731 Special Topics
 
 **San José State University** (2008–2018)
